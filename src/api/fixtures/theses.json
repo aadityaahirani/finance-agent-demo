@@ -1,0 +1,52 @@
+{
+  "AAPL": {
+    "id": "thesis-aapl-001",
+    "ticker": "AAPL",
+    "thesis_text": "Apple's competitive moat lies in its integrated hardware-software ecosystem and services flywheel. With 2B+ active devices, the switching cost is enormous. Services revenue (App Store, iCloud, Apple Music, Apple TV+) is growing at 14% YoY with 72%+ gross margins, creating a recurring revenue base that reduces dependence on hardware upgrade cycles. Key risks: regulatory pressure on App Store fees (EU DMA), China supply chain concentration through Foxconn/TSMC, and saturation in premium smartphone market.",
+    "created_at": "2025-06-08T10:00:00Z",
+    "updated_at": "2025-06-12T15:30:00Z",
+    "evaluation": {
+      "summary": "Thesis remains largely intact. Services revenue grew 14.2% in Q2 2025, above the 12% estimate, reinforcing the recurring revenue narrative. However, two structural risks warrant monitoring:\n\n1. **Supply chain concentration**: TSMC's reported fab capacity constraints in Q2 may affect iPhone 17 production timeline, challenging the supply chain resilience assumption.\n\n2. **EU DMA compliance**: Apple's alternative app store fees structure faces ongoing regulatory scrutiny. Potential revenue impact estimated at 2-4% of Services segment.\n\nThe ecosystem lock-in thesis is strengthening — Apple Vision Pro adoption is creating a new platform dependency layer.\n\nKey indicators:\n- Services revenue: Strong (▲ 14.2% YoY)\n- Ecosystem retention: Very strong (97% retention rate)\n- Supply chain: Monitor (TSMC constraints)\n- Regulatory risk: Moderate (EU DMA ongoing)\n- China exposure: Stable (diversification to India progressing)\n\nConfidence: 82%\nRecommendation: Hold — thesis intact, monitor TSMC supply chain developments"
+    }
+  },
+  "NVDA": {
+    "id": "thesis-nvda-002",
+    "ticker": "NVDA",
+    "thesis_text": "NVIDIA dominates the AI accelerator market with 80%+ market share in data center GPUs. The CUDA ecosystem creates massive developer lock-in. Key growth drivers: hyperscaler capex (MSFT, GOOGL, AMZN), sovereign AI initiatives, and enterprise AI adoption. Risks include customer concentration (top 5 customers = 50%+ revenue), potential custom silicon competition (Google TPU, Amazon Trainium), and geopolitical export controls on China sales.",
+    "created_at": "2025-06-09T11:00:00Z",
+    "updated_at": "2025-06-13T09:15:00Z",
+    "evaluation": {
+      "summary": "Thesis is under moderate pressure. While NVIDIA maintains GPU market dominance, two developments require attention:\n\n1. **Custom silicon acceleration**: Google's TPU v6 benchmarks show competitive inference performance at lower cost, and Microsoft is expanding Maia chip deployment. This doesn't break the thesis yet but narrows NVIDIA's moat.\n\n2. **Hyperscaler capex signals**: Recent earnings calls from MSFT and GOOGL suggest capex growth may decelerate in H2 2025, potentially affecting NVIDIA's data center revenue trajectory.\n\nPositive: CUDA ecosystem remains unchallenged for training workloads. Blackwell architecture adoption is ahead of schedule.\n\nKey indicators:\n- Market share: Strong (▲ 82% data center GPU)\n- CUDA ecosystem: Very strong (no viable alternative)\n- Customer concentration: Risk (top 5 = 53%)\n- Custom silicon threat: Growing (○ Watch)\n- Export controls: Stable (H20 chip compliant)\n\nConfidence: 71%\nRecommendation: Monitor — thesis intact but watch custom silicon trend"
+    }
+  },
+  "MSFT": {
+    "id": "thesis-msft-003",
+    "ticker": "MSFT",
+    "thesis_text": "Microsoft's structural advantage comes from its enterprise platform dominance (Azure, M365, GitHub) and AI monetization through Copilot integration across the entire product suite. Azure is the #2 cloud provider growing at 29% and the primary distribution channel for OpenAI models. Enterprise customers are deeply embedded in the Microsoft ecosystem with high switching costs. Key risks: OpenAI partnership economics and potential competition, AI monetization proving slower than expected, and antitrust scrutiny on bundling practices.",
+    "created_at": "2025-06-10T09:00:00Z",
+    "updated_at": "2025-06-12T16:45:00Z",
+    "evaluation": {
+      "summary": "Thesis is well-supported by recent data. Azure growth reaccelerated to 31% in Q3, driven by AI workloads. Copilot adoption metrics are encouraging:\n\n1. **Copilot monetization**: M365 Copilot seats grew 45% QoQ. Average revenue per Copilot user is $30/month, creating meaningful uplift on M365 ARPU.\n\n2. **Azure AI services**: Now representing 8% of Azure revenue (up from 5% last quarter), validating the AI distribution thesis.\n\nRisk area: OpenAI relationship dynamics remain complex. Microsoft's own Phi models suggest hedging strategy.\n\nKey indicators:\n- Azure growth: Strong (▲ 31% YoY)\n- Copilot adoption: Accelerating (▲ 45% QoQ seats)\n- Enterprise lock-in: Very strong (98% renewal rate)\n- OpenAI dependency: Moderate (diversifying with Phi)\n- Antitrust risk: Low (no material actions pending)\n\nConfidence: 88%\nRecommendation: Hold — thesis strengthening, AI monetization exceeding expectations"
+    }
+  },
+  "TSLA": {
+    "id": "thesis-tsla-004",
+    "ticker": "TSLA",
+    "thesis_text": "Tesla's long-term value hinges on autonomous driving (FSD) and energy storage, not just vehicle sales. The robotaxi network, if realized, transforms Tesla from an automaker (10x revenue multiple) to a technology platform (25x+ multiple). Energy storage (Megapack) is growing 100%+ YoY with strong margins. Key risks: FSD regulatory approval timeline uncertainty, increasing EV competition from BYD and legacy OEMs, margin pressure from price cuts, and Elon Musk's divided attention across companies.",
+    "created_at": "2025-06-07T14:00:00Z",
+    "updated_at": "2025-06-13T11:00:00Z",
+    "evaluation": {
+      "summary": "Thesis is under significant pressure. Multiple structural challenges have emerged:\n\n1. **FSD progress**: Despite v13 improvements, Level 4 regulatory approval remains elusive. Waymo has expanded to 5 cities, establishing first-mover advantage in robotaxi market.\n\n2. **Vehicle margins**: Automotive gross margins dropped to 16.3% (from 19.2% YoY) due to continued price competition. BYD's global expansion is accelerating.\n\n3. **Energy bright spot**: Megapack revenue grew 120% YoY, now 12% of total revenue. This partially validates the energy thesis but cannot yet offset automotive headwinds.\n\nThe core thesis assumption — that FSD will unlock platform economics — remains unproven on the current timeline.\n\nKey indicators:\n- FSD progress: Delayed (▼ L4 approval unclear)\n- Vehicle margins: Declining (▼ 16.3%)\n- Energy storage: Very strong (▲ 120% growth)\n- Competition: Intensifying (BYD, Waymo)\n- Brand/leadership: Risk (divided attention)\n\nConfidence: 48%\nRecommendation: Review — core FSD thesis timeline needs reassessment"
+    }
+  },
+  "GOOGL": {
+    "id": "thesis-googl-005",
+    "ticker": "GOOGL",
+    "thesis_text": "Alphabet's moat is built on search dominance (90%+ market share), YouTube's creator ecosystem, and Google Cloud's AI-first strategy. The company is the largest AI research lab (DeepMind/Google Brain) with advantages in model training at scale. Waymo is the clear leader in autonomous driving deployment. Key risks: DOJ antitrust remedies on search distribution deals, AI search disruption (ChatGPT, Perplexity), and Cloud profitability lagging behind AWS/Azure.",
+    "created_at": "2025-06-08T16:00:00Z",
+    "updated_at": "2025-06-11T14:20:00Z",
+    "evaluation": {
+      "summary": "Thesis is intact with improving trajectory. Key developments:\n\n1. **AI Overviews**: Google's AI-powered search results are driving higher engagement metrics. Contrary to disruption fears, AI integration is strengthening search moat by increasing query complexity and session duration.\n\n2. **Cloud profitability**: Google Cloud achieved 9.4% operating margin (up from 5.2% YoY), narrowing the gap with AWS/Azure. AI platform services are the key driver.\n\n3. **Waymo expansion**: Now operating in 5 cities with 150K+ weekly paid rides. The autonomous driving thesis is the strongest it's ever been.\n\nRisk: DOJ antitrust case remains the primary overhang. Potential remedies (distribution deal restrictions) could impact search revenue by 5-8%.\n\nKey indicators:\n- Search share: Stable (▲ 91.2% global)\n- AI integration: Strong (AI Overviews positive)\n- Cloud margin: Improving (▲ 9.4% operating)\n- Waymo: Leading (▲ 5 cities, 150K rides/week)\n- Antitrust risk: Material (DOJ case ongoing)\n\nConfidence: 79%\nRecommendation: Hold — thesis intact, monitor DOJ remedy outcome"
+    }
+  }
+}

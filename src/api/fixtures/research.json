@@ -1,0 +1,212 @@
+{
+  "AAPL": {
+    "steps": [
+      {
+        "name": "Triage",
+        "model": "Gemini Flash",
+        "duration_ms": 800,
+        "result": "Classified as \"structural\" — supply chain dependency identified"
+      },
+      {
+        "name": "Context Retrieval",
+        "model": null,
+        "duration_ms": 600,
+        "result": "Retrieved 2 upstream paths (TSM → AAPL), 1 downstream (AAPL → GOOGL)"
+      },
+      {
+        "name": "Deep Analysis",
+        "model": "Claude Sonnet",
+        "duration_ms": 2200,
+        "result": "Evaluating thesis assumptions against TSMC capacity constraints"
+      },
+      {
+        "name": "Policy Evaluation",
+        "model": null,
+        "duration_ms": 300,
+        "result": "Rule: supply_chain_impact — threshold exceeded (0.72 > 0.5)"
+      },
+      {
+        "name": "Action",
+        "model": null,
+        "duration_ms": 200,
+        "result": "Action: Review — email alert sent to portfolio manager"
+      }
+    ],
+    "result": {
+      "impact_score": 0.72,
+      "confidence": 0.85,
+      "action": "Review",
+      "summary": "TSMC fab capacity constraints reported in Q2 earnings may affect iPhone 17 production timeline, challenging the supply chain resilience assumption in your thesis.",
+      "dependency_path": "TSMC → AAPL (supplier)",
+      "thesis_assumption_challenged": "Supply chain diversity and resilience"
+    }
+  },
+  "NVDA": {
+    "steps": [
+      {
+        "name": "Triage",
+        "model": "Gemini Flash",
+        "duration_ms": 750,
+        "result": "Classified as \"structural\" — competitive landscape shift detected"
+      },
+      {
+        "name": "Context Retrieval",
+        "model": null,
+        "duration_ms": 500,
+        "result": "Retrieved 3 downstream paths (NVDA → MSFT, NVDA → GOOGL, NVDA → AMZN)"
+      },
+      {
+        "name": "Deep Analysis",
+        "model": "Claude Sonnet",
+        "duration_ms": 2500,
+        "result": "Evaluating custom silicon competition impact on GPU market dominance thesis"
+      },
+      {
+        "name": "Policy Evaluation",
+        "model": null,
+        "duration_ms": 350,
+        "result": "Rule: competitive_threat — moderate concern (0.58 > 0.5)"
+      },
+      {
+        "name": "Action",
+        "model": null,
+        "duration_ms": 150,
+        "result": "Action: Monitor — logged for trend tracking"
+      }
+    ],
+    "result": {
+      "impact_score": 0.58,
+      "confidence": 0.71,
+      "action": "Monitor",
+      "summary": "Google TPU v6 benchmarks show competitive inference performance, but CUDA ecosystem lock-in for training workloads remains NVIDIA's strongest moat. Custom silicon is a growing but not yet existential threat.",
+      "dependency_path": "NVDA → MSFT, GOOGL, AMZN (supplier)",
+      "thesis_assumption_challenged": "Unchallenged GPU market dominance"
+    }
+  },
+  "MSFT": {
+    "steps": [
+      {
+        "name": "Triage",
+        "model": "Gemini Flash",
+        "duration_ms": 700,
+        "result": "Classified as \"structural\" — AI monetization data point"
+      },
+      {
+        "name": "Context Retrieval",
+        "model": null,
+        "duration_ms": 450,
+        "result": "Retrieved 2 upstream paths (NVDA → MSFT, OPENAI → MSFT)"
+      },
+      {
+        "name": "Deep Analysis",
+        "model": "Claude Sonnet",
+        "duration_ms": 2100,
+        "result": "Validating Copilot revenue model against enterprise adoption metrics"
+      },
+      {
+        "name": "Policy Evaluation",
+        "model": null,
+        "duration_ms": 280,
+        "result": "Rule: thesis_validation — positive signal (confidence 0.88)"
+      },
+      {
+        "name": "Action",
+        "model": null,
+        "duration_ms": 120,
+        "result": "Action: Confirm — thesis strengthening, no action needed"
+      }
+    ],
+    "result": {
+      "impact_score": 0.35,
+      "confidence": 0.88,
+      "action": "Confirm",
+      "summary": "Copilot adoption metrics exceed expectations with 45% QoQ seat growth. Azure AI services now 8% of cloud revenue, validating the enterprise AI distribution thesis. No structural concerns identified.",
+      "dependency_path": "OPENAI → MSFT (partner), NVDA → MSFT (supplier)",
+      "thesis_assumption_challenged": "None — thesis assumptions validated"
+    }
+  },
+  "TSLA": {
+    "steps": [
+      {
+        "name": "Triage",
+        "model": "Gemini Flash",
+        "duration_ms": 850,
+        "result": "Classified as \"structural\" — competitive threat to core thesis"
+      },
+      {
+        "name": "Context Retrieval",
+        "model": null,
+        "duration_ms": 550,
+        "result": "Retrieved 1 upstream path (NVDA → TSLA)"
+      },
+      {
+        "name": "Deep Analysis",
+        "model": "Claude Sonnet",
+        "duration_ms": 2800,
+        "result": "Evaluating FSD timeline assumptions against Waymo market progress"
+      },
+      {
+        "name": "Policy Evaluation",
+        "model": null,
+        "duration_ms": 320,
+        "result": "Rule: competitive_landscape — high concern (0.81 > 0.5)"
+      },
+      {
+        "name": "Action",
+        "model": null,
+        "duration_ms": 180,
+        "result": "Action: Alert — thesis assumptions significantly challenged"
+      }
+    ],
+    "result": {
+      "impact_score": 0.81,
+      "confidence": 0.79,
+      "action": "Alert",
+      "summary": "Waymo's expansion to 5 cities with 150K+ weekly rides directly challenges Tesla's robotaxi thesis timeline. Combined with declining automotive margins (16.3%), the FSD-driven platform economics assumption requires reassessment.",
+      "dependency_path": "NVDA → TSLA (supplier)",
+      "thesis_assumption_challenged": "FSD-driven robotaxi network will unlock platform economics"
+    }
+  },
+  "GOOGL": {
+    "steps": [
+      {
+        "name": "Triage",
+        "model": "Gemini Flash",
+        "duration_ms": 720,
+        "result": "Classified as \"structural\" — regulatory development"
+      },
+      {
+        "name": "Context Retrieval",
+        "model": null,
+        "duration_ms": 480,
+        "result": "Retrieved 2 paths (GOOGL → AAPL customer, GOOGL ↔ AAPL competitor)"
+      },
+      {
+        "name": "Deep Analysis",
+        "model": "Claude Sonnet",
+        "duration_ms": 2300,
+        "result": "Assessing DOJ antitrust remedy impact on search distribution revenue"
+      },
+      {
+        "name": "Policy Evaluation",
+        "model": null,
+        "duration_ms": 290,
+        "result": "Rule: regulatory_risk — moderate concern (0.65 > 0.5)"
+      },
+      {
+        "name": "Action",
+        "model": null,
+        "duration_ms": 140,
+        "result": "Action: Monitor — track DOJ case progression"
+      }
+    ],
+    "result": {
+      "impact_score": 0.65,
+      "confidence": 0.79,
+      "action": "Monitor",
+      "summary": "DOJ antitrust remedy could restrict Google's search distribution agreements, potentially impacting 5-8% of search revenue. However, AI Overviews integration is strengthening organic search usage, partially offsetting distribution deal dependency.",
+      "dependency_path": "GOOGL → AAPL (customer — search distribution deal)",
+      "thesis_assumption_challenged": "Search distribution deal permanence"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "AAPL": [
+    {
+      "id": "eval-aapl-001",
+      "created_at": "2025-06-12T15:30:00Z",
+      "summary": "Thesis remains largely intact. Services revenue grew 14.2% in Q2 2025, above the 12% estimate, reinforcing the recurring revenue narrative. TSMC supply chain constraints and EU DMA compliance are the primary structural risks to monitor. Ecosystem retention rate at 97% supports the switching cost thesis. Confidence: 82%."
+    },
+    {
+      "id": "eval-aapl-002",
+      "created_at": "2025-06-10T09:00:00Z",
+      "summary": "Initial evaluation: Strong thesis with clear structural advantages. Services flywheel is well-documented. Supply chain concentration through TSMC is the most significant risk factor identified. Recommended monitoring frequency: weekly. Confidence: 78%."
+    }
+  ],
+  "NVDA": [
+    {
+      "id": "eval-nvda-001",
+      "created_at": "2025-06-13T09:15:00Z",
+      "summary": "Thesis under moderate pressure. Custom silicon competition (Google TPU v6, Amazon Trainium) is narrowing NVIDIA's performance advantage in inference workloads. CUDA ecosystem remains unchallenged for training. Hyperscaler capex deceleration signals warrant attention. Confidence: 71%."
+    }
+  ],
+  "MSFT": [
+    {
+      "id": "eval-msft-001",
+      "created_at": "2025-06-12T16:45:00Z",
+      "summary": "Thesis well-supported. Azure reacceleration to 31% growth validates the cloud AI distribution strategy. Copilot monetization is ahead of expectations with 45% QoQ seat growth. OpenAI dependency is being hedged through Phi model development. Confidence: 88%."
+    }
+  ],
+  "TSLA": [
+    {
+      "id": "eval-tsla-001",
+      "created_at": "2025-06-13T11:00:00Z",
+      "summary": "Thesis under significant pressure. FSD Level 4 approval timeline remains uncertain while Waymo establishes market presence. Automotive margins declining to 16.3%. Energy storage is the bright spot at 120% YoY growth but cannot offset core automotive headwinds. Core robotaxi thesis needs timeline reassessment. Confidence: 48%."
+    }
+  ],
+  "GOOGL": [
+    {
+      "id": "eval-googl-001",
+      "created_at": "2025-06-11T14:20:00Z",
+      "summary": "Thesis intact with improving trajectory. AI Overviews are strengthening search moat rather than disrupting it. Google Cloud margin improvement to 9.4% validates the profitability trajectory. Waymo is the clear autonomous driving leader at 150K weekly paid rides. DOJ antitrust remains primary risk. Confidence: 79%."
+    }
+  ]
+}

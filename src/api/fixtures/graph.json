@@ -1,0 +1,178 @@
+{
+  "nodes": [
+    {
+      "id": "node-aapl-001",
+      "ticker": "AAPL",
+      "company_name": "Apple Inc",
+      "sector": "Technology",
+      "industry": "Consumer Electronics",
+      "last_updated": "2025-06-13T14:30:00Z"
+    },
+    {
+      "id": "node-nvda-002",
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corp",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "last_updated": "2025-06-13T14:30:00Z"
+    },
+    {
+      "id": "node-msft-003",
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corp",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "last_updated": "2025-06-13T14:30:00Z"
+    },
+    {
+      "id": "node-tsla-004",
+      "ticker": "TSLA",
+      "company_name": "Tesla Inc",
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Manufacturers",
+      "last_updated": "2025-06-13T14:30:00Z"
+    },
+    {
+      "id": "node-googl-005",
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc",
+      "sector": "Technology",
+      "industry": "Internet Content & Information",
+      "last_updated": "2025-06-13T14:30:00Z"
+    },
+    {
+      "id": "node-tsmc-006",
+      "ticker": "TSM",
+      "company_name": "Taiwan Semiconductor",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "last_updated": "2025-06-13T14:30:00Z"
+    },
+    {
+      "id": "node-amzn-007",
+      "ticker": "AMZN",
+      "company_name": "Amazon.com Inc",
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "last_updated": "2025-06-13T14:30:00Z"
+    },
+    {
+      "id": "node-openai-008",
+      "ticker": "OPENAI",
+      "company_name": "OpenAI (Private)",
+      "sector": "Technology",
+      "industry": "Artificial Intelligence",
+      "last_updated": "2025-06-13T14:30:00Z"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-001",
+      "source_node_id": "node-tsmc-006",
+      "target_node_id": "node-aapl-001",
+      "relationship_type": "supplier",
+      "confidence_score": 0.95,
+      "evidence_quote": "TSMC manufactures Apple's A-series and M-series chips exclusively",
+      "source_url": "https://sec.gov/example",
+      "status": "approved",
+      "last_verified": "2025-06-10T00:00:00Z",
+      "created_at": "2025-06-08T10:00:00Z"
+    },
+    {
+      "id": "edge-002",
+      "source_node_id": "node-tsmc-006",
+      "target_node_id": "node-nvda-002",
+      "relationship_type": "supplier",
+      "confidence_score": 0.93,
+      "evidence_quote": "TSMC fabricates NVIDIA's GPU chips including Blackwell architecture",
+      "source_url": "https://sec.gov/example",
+      "status": "approved",
+      "last_verified": "2025-06-10T00:00:00Z",
+      "created_at": "2025-06-08T10:00:00Z"
+    },
+    {
+      "id": "edge-003",
+      "source_node_id": "node-googl-005",
+      "target_node_id": "node-aapl-001",
+      "relationship_type": "competitor",
+      "confidence_score": 0.82,
+      "evidence_quote": "Google and Apple compete in mobile OS market (Android vs iOS)",
+      "source_url": null,
+      "status": "approved",
+      "last_verified": "2025-06-09T00:00:00Z",
+      "created_at": "2025-06-08T12:00:00Z"
+    },
+    {
+      "id": "edge-004",
+      "source_node_id": "node-googl-005",
+      "target_node_id": "node-aapl-001",
+      "relationship_type": "customer",
+      "confidence_score": 0.90,
+      "evidence_quote": "Google pays Apple estimated $20B/year for default search engine placement on iOS",
+      "source_url": null,
+      "status": "approved",
+      "last_verified": "2025-06-09T00:00:00Z",
+      "created_at": "2025-06-08T12:30:00Z"
+    },
+    {
+      "id": "edge-005",
+      "source_node_id": "node-nvda-002",
+      "target_node_id": "node-msft-003",
+      "relationship_type": "supplier",
+      "confidence_score": 0.91,
+      "evidence_quote": "NVIDIA supplies GPUs for Microsoft Azure data centers and AI infrastructure",
+      "source_url": null,
+      "status": "approved",
+      "last_verified": "2025-06-10T00:00:00Z",
+      "created_at": "2025-06-09T10:00:00Z"
+    },
+    {
+      "id": "edge-006",
+      "source_node_id": "node-nvda-002",
+      "target_node_id": "node-googl-005",
+      "relationship_type": "supplier",
+      "confidence_score": 0.88,
+      "evidence_quote": "Google is a major customer of NVIDIA GPUs for cloud AI services",
+      "source_url": null,
+      "status": "approved",
+      "last_verified": "2025-06-10T00:00:00Z",
+      "created_at": "2025-06-09T10:30:00Z"
+    },
+    {
+      "id": "edge-007",
+      "source_node_id": "node-openai-008",
+      "target_node_id": "node-msft-003",
+      "relationship_type": "partner",
+      "confidence_score": 0.96,
+      "evidence_quote": "Microsoft has invested $13B+ in OpenAI and exclusively hosts OpenAI models on Azure",
+      "source_url": null,
+      "status": "approved",
+      "last_verified": "2025-06-11T00:00:00Z",
+      "created_at": "2025-06-09T14:00:00Z"
+    },
+    {
+      "id": "edge-008",
+      "source_node_id": "node-nvda-002",
+      "target_node_id": "node-tsla-004",
+      "relationship_type": "supplier",
+      "confidence_score": 0.72,
+      "evidence_quote": "Tesla uses NVIDIA DRIVE platform for autonomous driving compute",
+      "source_url": null,
+      "status": "proposed",
+      "last_verified": null,
+      "created_at": "2025-06-12T09:00:00Z"
+    },
+    {
+      "id": "edge-009",
+      "source_node_id": "node-amzn-007",
+      "target_node_id": "node-nvda-002",
+      "relationship_type": "customer",
+      "confidence_score": 0.85,
+      "evidence_quote": "Amazon Web Services is one of NVIDIA's largest GPU customers for cloud AI",
+      "source_url": null,
+      "status": "proposed",
+      "last_verified": null,
+      "created_at": "2025-06-12T09:30:00Z"
+    }
+  ]
+}
